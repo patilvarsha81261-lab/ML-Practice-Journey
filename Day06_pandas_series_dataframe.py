@@ -38,3 +38,7 @@ print(df.head(2))
 print("\nLast 2 rows:")
 print(df.tail(2))
 
+# 7. DataFrame shape
+print("\nShape:")
+print(df.shape)
+
