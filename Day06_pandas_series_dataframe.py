@@ -45,3 +45,7 @@ print(df.shape)
 # 8. Column names
 print("\nColumns:")
 print(df.columns)
+
+# 9. Data types
+print("\nData types:")
+print(df.dtypes)
