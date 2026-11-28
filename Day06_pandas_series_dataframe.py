@@ -19,3 +19,11 @@ df = pd.DataFrame(data)
 print("\nDataFrame:")
 print(df)
 
+# 3. Access a single column
+print("\nNames:")
+print(df["Name"])
+
+print("\nMarks:")
+print(df["Marks"])
+
+
