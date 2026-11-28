@@ -33,3 +33,8 @@ print(df[["Name", "Marks"]])
 # 5. Display first 2 rows
 print("\nFirst 2 rows:")
 print(df.head(2))
+
+# 6. Display last 2 rows
+print("\nLast 2 rows:")
+print(df.tail(2))
+
