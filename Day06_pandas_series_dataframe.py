@@ -26,7 +26,6 @@ print(df["Name"])
 print("\nMarks:")
 print(df["Marks"])
 
-
 # 4. Access multiple columns
 print("\nName and Marks:")
 print(df[["Name", "Marks"]])
