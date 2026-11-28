@@ -7,3 +7,15 @@ marks = pd.Series([85, 90, 78, 92, 88])
 print("Series:")
 print(marks)
 
+# 2. Create a DataFrame
+data = {
+    "Name": ["Amit", "Riya", "Rahul", "Sneha"],
+    "Age": [20, 21, 19, 22],
+    "Marks": [85, 90, 78, 92]
+}
+
+df = pd.DataFrame(data)
+
+print("\nDataFrame:")
+print(df)
+
