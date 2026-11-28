@@ -42,3 +42,6 @@ print(df.tail(2))
 print("\nShape:")
 print(df.shape)
 
+# 8. Column names
+print("\nColumns:")
+print(df.columns)
