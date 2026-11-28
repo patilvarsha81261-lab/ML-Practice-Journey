@@ -30,3 +30,7 @@ print(df["Marks"])
 # 4. Access multiple columns
 print("\nName and Marks:")
 print(df[["Name", "Marks"]])
+
+# 5. Display first 2 rows
+print("\nFirst 2 rows:")
+print(df.head(2))
