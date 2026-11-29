@@ -17,3 +17,7 @@ print(df)
 # 2. Select a single column
 print("\nNames:")
 print(df["Name"])
+
+# 3. Select multiple columns
+print("\nName and Marks:")
+print(df[["Name", "Marks"]])
