@@ -36,3 +36,7 @@ print(df.iloc[0])
 
 print("\nFirst 2 rows using iloc:")
 print(df.iloc[0:2])
+
+# 6. Filter marks greater than 80
+print("\nStudents with marks above 80:")
+print(df[df["Marks"] > 80])
