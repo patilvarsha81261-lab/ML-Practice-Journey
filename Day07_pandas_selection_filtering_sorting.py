@@ -21,3 +21,11 @@ print(df["Name"])
 # 3. Select multiple columns
 print("\nName and Marks:")
 print(df[["Name", "Marks"]])
+
+
+# 4. Select rows using loc
+print("\nRow using loc:")
+print(df.loc[0])
+
+print("\nRows using loc:")
+print(df.loc[0:2])
