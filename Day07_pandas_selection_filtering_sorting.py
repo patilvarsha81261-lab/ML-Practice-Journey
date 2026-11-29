@@ -1,0 +1,15 @@
+import pandas as pd
+
+# Day 7: Pandas Data Selection, Filtering and Sorting
+
+# 1. Create DataFrame
+data = {
+    "Name": ["Amit", "Riya", "Rahul", "Sneha", "Neha"],
+    "Age": [20, 21, 19, 22, 20],
+    "Marks": [85, 90, 78, 92, 65]
+}
+
+df = pd.DataFrame(data)
+
+print("Original DataFrame:")
+print(df)
