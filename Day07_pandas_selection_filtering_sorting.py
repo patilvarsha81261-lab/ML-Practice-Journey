@@ -48,3 +48,7 @@ print(df[(df["Marks"] >= 80) & (df["Age"] >= 20)])
 # 8. Filter using OR
 print("\nStudents with marks > 90 or age < 20:")
 print(df[(df["Marks"] > 90) | (df["Age"] < 20)])
+
+# 9. Sort marks ascending
+print("\nMarks sorted from low to high:")
+print(df.sort_values(by="Marks"))
