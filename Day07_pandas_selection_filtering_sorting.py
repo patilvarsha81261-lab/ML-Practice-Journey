@@ -29,3 +29,10 @@ print(df.loc[0])
 
 print("\nRows using loc:")
 print(df.loc[0:2])
+
+# 5. Select rows using iloc
+print("\nRow using iloc:")
+print(df.iloc[0])
+
+print("\nFirst 2 rows using iloc:")
+print(df.iloc[0:2])
