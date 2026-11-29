@@ -52,3 +52,7 @@ print(df[(df["Marks"] > 90) | (df["Age"] < 20)])
 # 9. Sort marks ascending
 print("\nMarks sorted from low to high:")
 print(df.sort_values(by="Marks"))
+
+# 10. Sort marks descending
+print("\nMarks sorted from high to low:")
+print(df.sort_values(by="Marks", ascending=False))
