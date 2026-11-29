@@ -40,3 +40,7 @@ print(df.iloc[0:2])
 # 6. Filter marks greater than 80
 print("\nStudents with marks above 80:")
 print(df[df["Marks"] > 80])
+
+# 7. Filter using multiple conditions (AND)
+print("\nStudents with marks >= 80 and age >= 20:")
+print(df[(df["Marks"] >= 80) & (df["Age"] >= 20)])
