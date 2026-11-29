@@ -44,3 +44,7 @@ print(df[df["Marks"] > 80])
 # 7. Filter using multiple conditions (AND)
 print("\nStudents with marks >= 80 and age >= 20:")
 print(df[(df["Marks"] >= 80) & (df["Age"] >= 20)])
+
+# 8. Filter using OR
+print("\nStudents with marks > 90 or age < 20:")
+print(df[(df["Marks"] > 90) | (df["Age"] < 20)])
