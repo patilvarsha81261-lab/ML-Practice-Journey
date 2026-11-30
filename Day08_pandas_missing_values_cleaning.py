@@ -39,3 +39,7 @@ df["Age"] = df["Age"].fillna(df["Age"].mean())
 
 print("\nAge after filling missing values with mean:")
 print(df)
+
+# 7. Check missing values again
+print("\nFinal missing value count:")
+print(df.isnull().sum())
