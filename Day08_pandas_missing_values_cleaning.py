@@ -13,3 +13,7 @@ df = pd.DataFrame(data)
 
 print("Original DataFrame:")
 print(df)
+
+# 2. Check missing values
+print("\nMissing values:")
+print(df.isnull())
