@@ -27,3 +27,9 @@ cleaned_df = df.dropna()
 
 print("\nDataFrame after dropna:")
 print(cleaned_df)
+
+# 5. Fill missing marks with 0
+df["Marks"] = df["Marks"].fillna(0)
+
+print("\nMarks after filling missing values with 0:")
+print(df)
