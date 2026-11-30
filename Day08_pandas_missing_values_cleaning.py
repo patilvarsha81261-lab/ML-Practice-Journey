@@ -21,3 +21,9 @@ print(df.isnull())
 # 3. Count missing values
 print("\nMissing value count:")
 print(df.isnull().sum())
+
+# 4. Remove rows with missing values
+cleaned_df = df.dropna()
+
+print("\nDataFrame after dropna:")
+print(cleaned_df)
