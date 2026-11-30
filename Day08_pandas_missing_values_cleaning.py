@@ -33,3 +33,9 @@ df["Marks"] = df["Marks"].fillna(0)
 
 print("\nMarks after filling missing values with 0:")
 print(df)
+
+# 6. Fill missing age with mean
+df["Age"] = df["Age"].fillna(df["Age"].mean())
+
+print("\nAge after filling missing values with mean:")
+print(df)
