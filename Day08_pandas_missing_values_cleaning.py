@@ -17,3 +17,7 @@ print(df)
 # 2. Check missing values
 print("\nMissing values:")
 print(df.isnull())
+
+# 3. Count missing values
+print("\nMissing value count:")
+print(df.isnull().sum())
