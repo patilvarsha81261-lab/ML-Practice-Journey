@@ -28,3 +28,18 @@ cleaned_df = df.dropna()
 print("\nDataFrame after dropna:")
 print(cleaned_df)
 
+# 5. Fill missing marks with 0
+df["Marks"] = df["Marks"].fillna(0)
+
+print("\nMarks after filling missing values with 0:")
+print(df)
+
+# 6. Fill missing age with mean
+df["Age"] = df["Age"].fillna(df["Age"].mean())
+
+print("\nAge after filling missing values with mean:")
+print(df)
+
+# 7. Check missing values again
+print("\nFinal missing value count:")
+print(df.isnull().sum())
