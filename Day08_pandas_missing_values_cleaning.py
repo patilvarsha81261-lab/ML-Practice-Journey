@@ -1,3 +1,15 @@
 # Day 8: Pandas Missing Values and Data Cleaning
 
 # 1. Create a dataset with missing values
+
+data = {
+    "Name": ["Amit", "Riya", "Rahul", "Sneha", "Neha"],
+    "Age": [20, 21, None, 22, 19],
+    "Marks": [85, None, 78, 92, 65],
+    "City": ["Pune", "Mumbai", None, "Satara", "Kolhapur"]
+}
+
+df = pd.DataFrame(data)
+
+print("Original DataFrame:")
+print(df)
