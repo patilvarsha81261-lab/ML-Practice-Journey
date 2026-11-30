@@ -1,5 +1,5 @@
 # Day 8: Pandas Missing Values and Data Cleaning
-
+import pandas as pd
 # 1. Create a dataset with missing values
 
 data = {
