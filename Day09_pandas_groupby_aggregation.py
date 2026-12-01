@@ -28,3 +28,7 @@ print("Lowest:", df["Marks"].min())
 print("Median:", df["Marks"].median())
 print("Count:", df["Marks"].count())
 
+
+# 4. Multiple aggregation functions
+print("\nStatistics by city:")
+print(df.groupby("City")["Marks"].agg(["mean", "max", "min", "count"]))
