@@ -18,3 +18,13 @@ print(df)
 # 2. Group by city and calculate average marks
 print("\nAverage marks by city:")
 print(df.groupby("City")["Marks"].mean())
+
+# 3. Calculate basic statistics
+print("\nOverall Statistics:")
+print("Average:", df["Marks"].mean())
+print("Total:", df["Marks"].sum())
+print("Highest:", df["Marks"].max())
+print("Lowest:", df["Marks"].min())
+print("Median:", df["Marks"].median())
+print("Count:", df["Marks"].count())
+
