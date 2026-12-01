@@ -37,3 +37,7 @@ print(df.groupby("City")["Marks"].agg(["mean", "max", "min", "count"]))
 # 5. Count students in each city
 print("\nStudents in each city:")
 print(df.groupby("City")["Name"].count())
+
+# 6. Group by city and calculate average age
+print("\nAverage age by city:")
+print(df.groupby("City")["Age"].mean())
