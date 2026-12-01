@@ -32,3 +32,8 @@ print("Count:", df["Marks"].count())
 # 4. Multiple aggregation functions
 print("\nStatistics by city:")
 print(df.groupby("City")["Marks"].agg(["mean", "max", "min", "count"]))
+
+
+# 5. Count students in each city
+print("\nStudents in each city:")
+print(df.groupby("City")["Name"].count())
