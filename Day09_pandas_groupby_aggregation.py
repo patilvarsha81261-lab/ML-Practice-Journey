@@ -14,3 +14,7 @@ df = pd.DataFrame(data)
 
 print("Original DataFrame:")
 print(df)
+
+# 2. Group by city and calculate average marks
+print("\nAverage marks by city:")
+print(df.groupby("City")["Marks"].mean())
