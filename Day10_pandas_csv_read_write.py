@@ -32,3 +32,13 @@ print(new_df.head(3))
 # 5. Display last 2 rows
 print("\nLast 2 rows:")
 print(new_df.tail(2))
+
+# 6. Display dataset information
+print("\nDataset Shape:")
+print(new_df.shape)
+
+print("\nColumn Names:")
+print(new_df.columns)
+
+print("\nDataset Information:")
+new_df.info()
