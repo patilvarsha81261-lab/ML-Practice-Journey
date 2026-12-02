@@ -1,3 +1,16 @@
 import pandas as pd
 
 # Day 10: Pandas CSV Reading and Writing
+
+# 1. Create a sample dataset
+data = {
+    "Name": ["Amit", "Riya", "Rahul", "Sneha", "Neha"],
+    "Age": [20, 21, 19, 22, 20],
+    "Marks": [85, 90, 78, 92, 65],
+    "City": ["Pune", "Mumbai", "Pune", "Satara", "Kolhapur"]
+}
+
+df = pd.DataFrame(data)
+
+print("Original DataFrame:")
+print(df)
