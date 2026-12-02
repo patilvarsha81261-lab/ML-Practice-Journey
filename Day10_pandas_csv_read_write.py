@@ -14,3 +14,7 @@ df = pd.DataFrame(data)
 
 print("Original DataFrame:")
 print(df)
+
+# 2. Save DataFrame as CSV
+df.to_csv("students.csv", index=False)
+print("\nStudents CSV file created successfully!")
