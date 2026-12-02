@@ -52,3 +52,9 @@ top_students = new_df[new_df["Marks"] > 80]
 
 print("\nTop Students:")
 print(top_students)
+
+
+# 9. Save filtered data into another CSV
+top_students.to_csv("top_students.csv", index=False)
+
+print("\nTop students CSV file created successfully!")
