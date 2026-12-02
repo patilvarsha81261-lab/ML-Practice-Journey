@@ -42,3 +42,7 @@ print(new_df.columns)
 
 print("\nDataset Information:")
 new_df.info()
+
+# 7. Statistical summary
+print("\nStatistical Summary:")
+print(new_df.describe())
