@@ -18,3 +18,9 @@ print(df)
 # 2. Save DataFrame as CSV
 df.to_csv("students.csv", index=False)
 print("\nStudents CSV file created successfully!")
+
+# 3. Read CSV file
+new_df = pd.read_csv("students.csv")
+
+print("\nReading CSV file:")
+print(new_df)
