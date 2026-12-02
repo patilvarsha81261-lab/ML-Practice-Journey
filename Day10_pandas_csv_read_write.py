@@ -28,3 +28,7 @@ print(new_df)
 # 4. Display first 3 rows
 print("\nFirst 3 rows:")
 print(new_df.head(3))
+
+# 5. Display last 2 rows
+print("\nLast 2 rows:")
+print(new_df.tail(2))
