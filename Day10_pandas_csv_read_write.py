@@ -46,3 +46,9 @@ new_df.info()
 # 7. Statistical summary
 print("\nStatistical Summary:")
 print(new_df.describe())
+
+# 8. Filter students with marks above 80
+top_students = new_df[new_df["Marks"] > 80]
+
+print("\nTop Students:")
+print(top_students)
