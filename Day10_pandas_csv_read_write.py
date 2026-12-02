@@ -24,3 +24,7 @@ new_df = pd.read_csv("students.csv")
 
 print("\nReading CSV file:")
 print(new_df)
+
+# 4. Display first 3 rows
+print("\nFirst 3 rows:")
+print(new_df.head(3))
