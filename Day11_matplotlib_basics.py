@@ -21,3 +21,6 @@ plt.grid(True)
 
 # 6. Add legend
 plt.legend(["Student Marks"])
+
+# 7. Display graph
+plt.show()
