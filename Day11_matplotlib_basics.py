@@ -11,3 +11,7 @@ plt.plot(days, marks, color="blue", marker="o", linestyle="-")
 
 # 3. Add title
 plt.title("Student Performance")
+
+# 4. Add axis labels
+plt.xlabel("Days")
+plt.ylabel("Marks")
