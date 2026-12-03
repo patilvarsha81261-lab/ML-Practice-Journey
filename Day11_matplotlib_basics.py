@@ -8,3 +8,6 @@ marks = [45, 55, 65, 75, 90]
 
 # 2. Create line graph
 plt.plot(days, marks, color="blue", marker="o", linestyle="-")
+
+# 3. Add title
+plt.title("Student Performance")
