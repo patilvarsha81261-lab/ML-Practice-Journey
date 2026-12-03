@@ -18,3 +18,6 @@ plt.ylabel("Marks")
 
 # 5. Add grid
 plt.grid(True)
+
+# 6. Add legend
+plt.legend(["Student Marks"])
