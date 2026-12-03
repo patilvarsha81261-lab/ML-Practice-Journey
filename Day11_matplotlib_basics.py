@@ -15,3 +15,6 @@ plt.title("Student Performance")
 # 4. Add axis labels
 plt.xlabel("Days")
 plt.ylabel("Marks")
+
+# 5. Add grid
+plt.grid(True)
