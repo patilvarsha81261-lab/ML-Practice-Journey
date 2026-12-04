@@ -17,3 +17,8 @@ plt.grid(axis="y", linestyle="--", alpha=0.5)
 # 5. Display values on top of bars
 for i, mark in enumerate(marks):
     plt.text(i, mark + 1, str(mark), ha="center")
+
+    # 6. Display chart
+plt.show()
+
+
