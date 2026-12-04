@@ -10,3 +10,6 @@ plt.bar(students, marks, color="skyblue")
 plt.title("Student Marks Comparison")
 plt.xlabel("Students")
 plt.ylabel("Marks")
+
+# 4. Add grid
+plt.grid(axis="y", linestyle="--", alpha=0.5)
