@@ -30,3 +30,29 @@ plt.ylabel("Students")
 
 plt.show()
 
+# 8. Compare two subjects
+maths = [80, 90, 75, 85, 70]
+science = [85, 88, 80, 90, 75]
+
+x = range(len(students))
+width = 0.35
+
+plt.bar(x, maths, width=width, label="Maths", color="blue")
+plt.bar(
+    [i + width for i in x],
+    science,
+    width=width,
+    label="Science",
+    color="green"
+)
+
+plt.title("Maths vs Science Marks")
+plt.xlabel("Students")
+plt.ylabel("Marks")
+
+plt.xticks([i + width / 2 for i in x], students)
+plt.legend()
+plt.grid(axis="y", linestyle="--", alpha=0.5)
+
+plt.show()
+
