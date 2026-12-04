@@ -5,3 +5,8 @@ marks = [85, 90, 78, 92, 65]
 
 # 2. Create vertical bar chart
 plt.bar(students, marks, color="skyblue")
+
+# 3. Add title and labels
+plt.title("Student Marks Comparison")
+plt.xlabel("Students")
+plt.ylabel("Marks")
