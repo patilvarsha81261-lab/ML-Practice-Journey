@@ -21,4 +21,12 @@ for i, mark in enumerate(marks):
     # 6. Display chart
 plt.show()
 
+# 7. Create horizontal bar chart
+plt.barh(students, marks, color="orange")
+
+plt.title("Horizontal Student Marks Chart")
+plt.xlabel("Marks")
+plt.ylabel("Students")
+
+plt.show()
 
