@@ -2,3 +2,6 @@
 import matplotlib.pyplot as plt
 students = ["Amit", "Riya", "Rahul", "Sneha", "Neha"]
 marks = [85, 90, 78, 92, 65]
+
+# 2. Create vertical bar chart
+plt.bar(students, marks, color="skyblue")
