@@ -58,3 +58,23 @@ plt.ylabel("Student Scores")
 plt.grid(True)
 
 plt.show()
+
+
+# 4. SCATTER PLOT WITH DIFFERENT COLOR
+
+plt.figure(figsize=(7, 5))
+
+plt.scatter(
+    study_hours,
+    student_scores,
+    color="red",
+    s=100,
+    alpha=0.7
+)
+
+plt.title("Relationship Between Study Hours and Marks")
+plt.xlabel("Study Hours")
+plt.ylabel("Marks")
+
+plt.show()
+
