@@ -37,3 +37,24 @@ plt.ylabel("Number of Students")
 plt.grid(axis="y", alpha=0.5)
 
 plt.show()
+
+# 3. SCATTER PLOT
+
+study_hours = [1, 2, 3, 4, 5, 6, 7, 8]
+student_scores = [35, 40, 50, 55, 65, 70, 80, 90]
+
+plt.figure(figsize=(7, 5))
+
+plt.scatter(
+    study_hours,
+    student_scores,
+    color="green",
+    marker="o"
+)
+
+plt.title("Study Hours vs Student Scores")
+plt.xlabel("Study Hours")
+plt.ylabel("Student Scores")
+plt.grid(True)
+
+plt.show()
