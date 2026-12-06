@@ -27,3 +27,12 @@ plt.plot(days, marks, marker="o", color="blue")
 plt.title("Student Performance")
 plt.xlabel("Days")
 plt.ylabel("Marks")
+
+# 4. Second subplot: Bar chart
+plt.subplot(2, 2, 2)
+
+plt.bar(students, scores, color="orange")
+
+plt.title("Student Marks")
+plt.xlabel("Students")
+plt.ylabel("Scores")
