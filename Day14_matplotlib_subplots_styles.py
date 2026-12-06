@@ -45,3 +45,12 @@ plt.scatter(study_hours, performance, color="green")
 plt.title("Study Hours vs Performance")
 plt.xlabel("Study Hours")
 plt.ylabel("Performance")
+# 6. Fourth subplot: Histogram
+plt.subplot(2, 2, 4)
+
+plt.hist(scores, bins=5, color="purple", edgecolor="black")
+
+plt.title("Marks Distribution")
+plt.xlabel("Marks")
+plt.ylabel("Frequency")
+
