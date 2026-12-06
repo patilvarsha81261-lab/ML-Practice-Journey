@@ -1,0 +1,13 @@
+import matplotlib.pyplot as plt
+
+# Day 14: Matplotlib Subplots, Styles and Saving Graphs
+
+# Sample data
+days = [1, 2, 3, 4, 5]
+marks = [45, 55, 65, 75, 90]
+
+students = ["Amit", "Riya", "Rahul", "Sneha", "Neha"]
+scores = [85, 90, 78, 92, 65]
+
+study_hours = [1, 2, 3, 4, 5, 6]
+performance = [35, 45, 55, 65, 75, 90]
