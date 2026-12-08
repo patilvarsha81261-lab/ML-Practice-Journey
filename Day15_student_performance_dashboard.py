@@ -52,3 +52,12 @@ plt.title("Marks Distribution")
 plt.xlabel("Marks")
 plt.ylabel("Frequency")
 
+# 7. Adjust spacing
+plt.tight_layout()
+
+# 8. Save graph
+plt.savefig("Day14_graphs.png", dpi=300)
+
+# 9. Display all graphs
+plt.show()
+
