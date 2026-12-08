@@ -34,3 +34,12 @@ plt.title("Student Marks")
 plt.xlabel("Students")
 plt.ylabel("Scores")
 
+# 5. Third subplot: Scatter plot
+plt.subplot(2, 2, 3)
+
+plt.scatter(study_hours, performance, color="green")
+
+plt.title("Study Hours vs Performance")
+plt.xlabel("Study Hours")
+plt.ylabel("Performance")
+
