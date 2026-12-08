@@ -2,8 +2,6 @@
 
 import matplotlib.pyplot as plt
 
-# Day 14: Matplotlib Subplots, Styles and Saving Graphs
-
 # Sample data
 days = [1, 2, 3, 4, 5]
 marks = [45, 55, 65, 75, 90]
