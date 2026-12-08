@@ -9,3 +9,10 @@ scores = [85, 90, 78, 92, 65]
 
 study_hours = [1, 2, 3, 4, 5, 6]
 performance = [35, 45, 55, 65, 75, 90]
+
+# 1. Set graph style
+plt.style.use("ggplot")
+
+# 2. Create figure with multiple subplots
+plt.figure(figsize=(12, 8))
+
