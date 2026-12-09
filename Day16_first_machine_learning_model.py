@@ -32,3 +32,8 @@ prediction = model.predict(new_student)
 
 # 5. Display result
 print("Study Hours:", new_student[0][0])
+
+if prediction[0] == 1:
+    print("Prediction: Student may PASS")
+else:
+    print("Prediction: Student may FAIL")
