@@ -1,0 +1,20 @@
+# Day 16: First Machine Learning Model
+
+# Import libraries
+from sklearn.neighbors import KNeighborsClassifier
+
+# 1. Training data
+# Study hours
+X = [
+    [1],
+    [2],
+    [3],
+    [4],
+    [5],
+    [6],
+    [7],
+    [8]
+]
+
+# Results: 0 = Fail, 1 = Pass
+y = [0, 0, 0, 0, 1, 1, 1, 1]
