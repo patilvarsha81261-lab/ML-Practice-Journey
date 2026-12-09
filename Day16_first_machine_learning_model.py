@@ -27,3 +27,5 @@ model.fit(X, y)
 
 # 4. Predict result for a new student
 new_student = [[5]]
+
+prediction = model.predict(new_student)
