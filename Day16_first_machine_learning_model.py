@@ -18,3 +18,6 @@ X = [
 
 # Results: 0 = Fail, 1 = Pass
 y = [0, 0, 0, 0, 1, 1, 1, 1]
+
+# 2. Create ML model
+model = KNeighborsClassifier(n_neighbors=3)
