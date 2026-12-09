@@ -24,3 +24,6 @@ model = KNeighborsClassifier(n_neighbors=3)
 
 # 3. Train the model
 model.fit(X, y)
+
+# 4. Predict result for a new student
+new_student = [[5]]
