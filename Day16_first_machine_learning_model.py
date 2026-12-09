@@ -21,3 +21,6 @@ y = [0, 0, 0, 0, 1, 1, 1, 1]
 
 # 2. Create ML model
 model = KNeighborsClassifier(n_neighbors=3)
+
+# 3. Train the model
+model.fit(X, y)
