@@ -16,7 +16,6 @@ model.fit(X, y)
 
 # Predict for a new student
 new_student = [[6]]
-
 prediction = model.predict(new_student)
 
 # Display result
