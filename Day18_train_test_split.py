@@ -20,3 +20,10 @@ model = KNeighborsClassifier(n_neighbors=3)
 
 # 3. Train model
 model.fit(X_train, y_train)
+
+# 4. Test model
+accuracy = model.score(X_test, y_test)
+
+print("Training data:", len(X_train))
+print("Testing data:", len(X_test))
+print("Model Accuracy:", accuracy)
