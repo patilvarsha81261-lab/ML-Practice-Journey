@@ -17,3 +17,6 @@ X_train, X_test, y_train, y_test = train_test_split(
 
 # 2. Create model
 model = KNeighborsClassifier(n_neighbors=3)
+
+# 3. Train model
+model.fit(X_train, y_train)
