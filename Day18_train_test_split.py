@@ -14,3 +14,6 @@ y = [0, 0, 0, 0, 0, 1, 1, 1, 1, 1]
 X_train, X_test, y_train, y_test = train_test_split(
     X, y, test_size=0.2, random_state=42
 )
+
+# 2. Create model
+model = KNeighborsClassifier(n_neighbors=3)
