@@ -27,3 +27,11 @@ accuracy = model.score(X_test, y_test)
 print("Training data:", len(X_train))
 print("Testing data:", len(X_test))
 print("Model Accuracy:", accuracy)
+
+# 5. Predict for a new student
+prediction = model.predict([[7]])
+
+if prediction[0] == 1:
+    print("Prediction: Student may PASS")
+else:
+    print("Prediction: Student may FAIL")
