@@ -9,3 +9,8 @@ X = [[1], [2], [3], [4], [5],
 
 # 0 = Fail, 1 = Pass
 y = [0, 0, 0, 0, 0, 1, 1, 1, 1, 1]
+
+# 1. Divide data into training and testing
+X_train, X_test, y_train, y_test = train_test_split(
+    X, y, test_size=0.2, random_state=42
+)
