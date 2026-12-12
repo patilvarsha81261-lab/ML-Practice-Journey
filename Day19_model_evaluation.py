@@ -7,6 +7,7 @@ from sklearn.metrics import (
     f1_score,
     confusion_matrix
 )
+
 # Actual results
 y_actual = [1, 1, 0, 0, 1, 0, 1, 0]
 
