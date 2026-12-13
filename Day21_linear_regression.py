@@ -1,0 +1,10 @@
+# Day 21: Linear Regression
+
+from sklearn.linear_model import LinearRegression
+
+# 1. Training data
+# Study hours
+X = [[1], [2], [3], [4], [5], [6]]
+
+# Marks
+y = [20, 30, 40, 50, 60, 70]
