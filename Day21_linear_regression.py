@@ -11,3 +11,6 @@ y = [20, 30, 40, 50, 60, 70]
 
 # 2. Create Linear Regression model
 model = LinearRegression()
+
+# 3. Train the model
+model.fit(X, y)
