@@ -14,3 +14,8 @@ model = LinearRegression()
 
 # 3. Train the model
 model.fit(X, y)
+
+# 4. Predict marks for 7 study hours
+new_student = [[7]]
+
+prediction = model.predict(new_student)
