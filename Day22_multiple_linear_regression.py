@@ -15,3 +15,6 @@ X = [
 
 # Student marks
 y = [40, 45, 50, 55, 60, 65]
+
+# 2. Create model
+model = LinearRegression()
