@@ -21,3 +21,8 @@ model = LinearRegression()
 
 # 3. Train model
 model.fit(X, y)
+
+# 4. Predict marks for a new student
+new_student = [[7, 90]]
+
+prediction = model.predict(new_student)
