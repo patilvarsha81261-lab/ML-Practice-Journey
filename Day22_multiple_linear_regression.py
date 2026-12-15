@@ -31,3 +31,7 @@ prediction = model.predict(new_student)
 print("Study Hours:", new_student[0][0])
 print("Attendance:", new_student[0][1])
 print("Predicted Marks:", prediction[0])
+
+# 6. Display coefficients
+print("Coefficients:", model.coef_)
+print("Intercept:", model.intercept_)
