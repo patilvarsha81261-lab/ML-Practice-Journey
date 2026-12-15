@@ -26,3 +26,8 @@ model.fit(X, y)
 new_student = [[7, 90]]
 
 prediction = model.predict(new_student)
+
+# 5. Display result
+print("Study Hours:", new_student[0][0])
+print("Attendance:", new_student[0][1])
+print("Predicted Marks:", prediction[0])
