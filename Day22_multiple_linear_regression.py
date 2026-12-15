@@ -18,3 +18,6 @@ y = [40, 45, 50, 55, 60, 65]
 
 # 2. Create model
 model = LinearRegression()
+
+# 3. Train model
+model.fit(X, y)
