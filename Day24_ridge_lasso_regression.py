@@ -10,3 +10,19 @@ ridge_model = Ridge(alpha=1.0)
 
 # Train Ridge model
 ridge_model.fit(X, y)
+
+# Ridge prediction
+ridge_prediction = ridge_model.predict([[7]])
+
+# Create Lasso model
+lasso_model = Lasso(alpha=1.0)
+
+# Train Lasso model
+lasso_model.fit(X, y)
+
+# Lasso prediction
+lasso_prediction = lasso_model.predict([[7]])
+
+# Display results
+print("Ridge Prediction:", ridge_prediction[0])
+print("Lasso Prediction:", lasso_prediction[0])
