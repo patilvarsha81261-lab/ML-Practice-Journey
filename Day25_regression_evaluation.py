@@ -17,3 +17,15 @@ mae = mean_absolute_error(y_actual, y_predicted)
 
 # Calculate MSE
 mse = mean_squared_error(y_actual, y_predicted)
+
+# Calculate RMSE
+rmse = mse ** 0.5
+
+# Calculate R2 Score
+r2 = r2_score(y_actual, y_predicted)
+
+# Display results
+print("MAE:", mae)
+print("MSE:", mse)
+print("RMSE:", rmse)
+print("R2 Score:", r2)
