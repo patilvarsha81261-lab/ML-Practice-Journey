@@ -11,3 +11,12 @@ model = KNeighborsClassifier(n_neighbors=3)
 
 # Train model
 model.fit(X, y)
+
+# Predict for a new student
+prediction = model.predict([[6]])
+
+# Display result
+if prediction[0] == 1:
+    print("Student Result: PASS")
+else:
+    print("Student Result: FAIL")
