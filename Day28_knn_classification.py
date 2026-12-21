@@ -8,3 +8,15 @@ X = [[1], [2], [3], [4], [5],
 
 # 0 = Fail, 1 = Pass
 y = [0, 0, 0, 0, 0, 1, 1, 1, 1, 1]
+
+# Create KNN model
+model = KNeighborsClassifier(n_neighbors=3)
+
+# Train model
+model.fit(X, y)
+
+# Predict for a new student
+new_student = [[7]]
+
+prediction = model.predict(new_student)
+
