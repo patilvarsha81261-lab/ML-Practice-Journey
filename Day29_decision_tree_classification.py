@@ -14,3 +14,16 @@ model = DecisionTreeClassifier(random_state=42)
 
 # Train model
 model.fit(X, y)
+
+# Predict for a new student
+new_student = [[7]]
+
+prediction = model.predict(new_student)
+
+# Display result
+print("Study Hours:", new_student[0][0])
+
+if prediction[0] == 1:
+    print("Student Result: PASS")
+else:
+    print("Student Result: FAIL")
