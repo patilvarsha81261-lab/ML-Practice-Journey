@@ -9,3 +9,11 @@ X = [[1], [2], [3], [4], [5],
 # 0 = Fail, 1 = Pass
 y = [0, 0, 0, 0, 0, 1, 1, 1, 1, 1]
 
+
+# Create Random Forest model
+model = RandomForestClassifier(
+    n_estimators=100,
+    random_state=42
+)
+
+
