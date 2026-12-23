@@ -16,4 +16,11 @@ model = RandomForestClassifier(
     random_state=42
 )
 
+# Train model
+model.fit(X, y)
+
+# Predict for a new student
+new_student = [[7]]
+
+prediction = model.predict(new_student)
 
