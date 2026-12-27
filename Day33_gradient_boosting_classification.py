@@ -34,4 +34,13 @@ model.fit(X_train, y_train)
 # Predict test data
 y_pred = model.predict(X_test)
 
+# Accuracy
+accuracy = accuracy_score(y_test, y_pred)
+
+print("Gradient Boosting Classification")
+print("--------------------------------")
+print("Accuracy:", accuracy * 100, "%")
+print("\nClassification Report:")
+print(classification_report(y_test, y_pred, zero_division=0))
+
 
