@@ -31,4 +31,7 @@ model = GradientBoostingClassifier(random_state=42)
 # Train model
 model.fit(X_train, y_train)
 
+# Predict test data
+y_pred = model.predict(X_test)
+
 
