@@ -4,3 +4,18 @@ import numpy as np
 from sklearn.ensemble import GradientBoostingClassifier
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import accuracy_score, classification_report
+
+# Dataset: Study hours and result
+X = np.array([
+    [1], [2], [3], [4], [5],
+    [6], [7], [8], [9], [10],
+    [2.5], [3.5], [4.5], [5.5], [6.5],
+    [7.5], [8.5], [9.5], [1.5], [5.2]
+])
+
+y = np.array([
+    0, 0, 0, 0, 1,
+    1, 1, 1, 1, 1,
+    0, 0, 1, 1, 1,
+    1, 1, 1, 0, 1
+])
