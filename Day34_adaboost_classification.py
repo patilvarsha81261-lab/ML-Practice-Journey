@@ -38,3 +38,12 @@ model.fit(X_train, y_train)
 
 # Predictions
 y_pred = model.predict(X_test)
+
+# Evaluate model
+accuracy = accuracy_score(y_test, y_pred)
+
+print("AdaBoost Classification")
+print("-----------------------")
+print("Accuracy:", accuracy * 100, "%")
+print("\nClassification Report:")
+print(classification_report(y_test, y_pred, zero_division=0))
