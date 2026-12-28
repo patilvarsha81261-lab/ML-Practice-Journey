@@ -32,3 +32,9 @@ model = AdaBoostClassifier(
     learning_rate=1.0,
     random_state=42
 )
+
+# Train model
+model.fit(X_train, y_train)
+
+# Predictions
+y_pred = model.predict(X_test)
