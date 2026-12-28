@@ -26,3 +26,9 @@ X_train, X_test, y_train, y_test = train_test_split(
     X, y, test_size=0.2, random_state=42
 )
 
+# Create AdaBoost model
+model = AdaBoostClassifier(
+    n_estimators=50,
+    learning_rate=1.0,
+    random_state=42
+)
