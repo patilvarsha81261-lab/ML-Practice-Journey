@@ -1,3 +1,4 @@
+
 # Day 35: HistGradientBoosting Classification
 
 import numpy as np
@@ -25,7 +26,6 @@ y = np.array([
     0, 1, 1, 1, 1,
     0, 1, 1, 0, 1
 ])
-
 
 # Split data
 X_train, X_test, y_train, y_test = train_test_split(
@@ -62,4 +62,3 @@ if prediction[0] == 1:
     print("Prediction: PASS")
 else:
     print("Prediction: FAIL")
-
