@@ -53,3 +53,13 @@ print("-----------------------------------")
 print("Accuracy:", round(accuracy * 100, 2), "%")
 print("\nClassification Report:")
 print(classification_report(y_test, y_pred, zero_division=0))
+
+# New student prediction
+hours = float(input("\nEnter study hours: "))
+prediction = model.predict([[hours]])
+
+if prediction[0] == 1:
+    print("Prediction: PASS")
+else:
+    print("Prediction: FAIL")
+
