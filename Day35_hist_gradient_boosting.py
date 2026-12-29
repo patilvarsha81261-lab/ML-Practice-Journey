@@ -38,3 +38,10 @@ model = HistGradientBoostingClassifier(
     learning_rate=0.1,
     random_state=42
 )
+
+# Train model
+model.fit(X_train, y_train)
+
+# Predictions
+y_pred = model.predict(X_test)
+
