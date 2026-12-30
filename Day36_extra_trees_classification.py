@@ -4,3 +4,23 @@ import numpy as np
 from sklearn.ensemble import ExtraTreesClassifier
 from sklearn.model_selection import train_test_split
 from sklearn.metrics import accuracy_score, classification_report
+# Dataset: Study Hours
+# 0 = Fail, 1 = Pass
+
+X = np.array([
+    [1], [2], [3], [4], [5],
+    [6], [7], [8], [9], [10],
+    [2.5], [3.5], [4.5], [5.5], [6.5],
+    [7.5], [8.5], [9.5], [1.5], [5.2],
+    [3.2], [4.2], [6.2], [7.2], [8.2],
+    [2.2], [5.8], [9.2], [1.8], [6.8]
+])
+
+y = np.array([
+    0, 0, 0, 0, 1,
+    1, 1, 1, 1, 1,
+    0, 0, 1, 1, 1,
+    1, 1, 1, 0, 1,
+    0, 1, 1, 1, 1,
+    0, 1, 1, 0, 1
+])
