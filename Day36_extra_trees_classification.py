@@ -41,3 +41,14 @@ model.fit(X_train, y_train)
 
 # Predict test data
 y_pred = model.predict(X_test)
+
+# Evaluate model
+accuracy = accuracy_score(y_test, y_pred)
+
+print("Extra Trees Classification")
+print("--------------------------")
+print("Accuracy:", round(accuracy * 100, 2), "%")
+
+print("\nClassification Report:")
+print(classification_report(y_test, y_pred, zero_division=0))
+
