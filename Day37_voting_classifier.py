@@ -54,4 +54,13 @@ model.fit(X_train, y_train)
 # Prediction
 y_pred = model.predict(X_test)
 
+# Evaluation
+accuracy = accuracy_score(y_test, y_pred)
+
+print("Voting Classifier")
+print("-----------------")
+print("Accuracy:", round(accuracy * 100, 2), "%")
+
+print("\nClassification Report:")
+print(classification_report(y_test, y_pred, zero_division=0))
 
