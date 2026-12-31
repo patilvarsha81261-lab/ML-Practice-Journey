@@ -38,3 +38,13 @@ dt = DecisionTreeClassifier(random_state=42)
 rf = RandomForestClassifier(n_estimators=100, random_state=42)
 et = ExtraTreesClassifier(n_estimators=100, random_state=42)
 
+# Voting Classifier
+model = VotingClassifier(
+    estimators=[
+        ("decision_tree", dt),
+        ("random_forest", rf),
+        ("extra_trees", et)
+    ],
+    voting="hard"
+)
+
