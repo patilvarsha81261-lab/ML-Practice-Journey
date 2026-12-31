@@ -48,3 +48,10 @@ model = VotingClassifier(
     voting="hard"
 )
 
+# Train model
+model.fit(X_train, y_train)
+
+# Prediction
+y_pred = model.predict(X_test)
+
+
