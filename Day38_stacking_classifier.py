@@ -42,4 +42,19 @@ base_models = [
     ("extra_trees", ExtraTreesClassifier(n_estimators=100, random_state=42))
 ]
 
+# Final model
+final_model = LogisticRegression()
+
+# Create Stacking Classifier
+model = StackingClassifier(
+    estimators=base_models,
+    final_estimator=final_model,
+    cv=3
+)
+
+# Train model
+model.fit(X_train, y_train)
+
+# Predict
+y_pred = model.predict(X_test)
 
